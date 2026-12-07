@@ -54,8 +54,8 @@ export default function Contact() {
                 </Row>
                 <div className="divider-h" />
                 <Row icon={<PhoneIcon />} label="Phone">
-                  <a href="tel:+17148523125" className="font-body text-sm text-parchment hover:text-gold-light transition-colors duration-300 focus-visible:text-gold">
-                    (714) 852-3125
+                  <a href="tel:+17148523325" className="font-body text-sm text-parchment hover:text-gold-light transition-colors duration-300 focus-visible:text-gold">
+                    (714) 852-3325
                   </a>
                 </Row>
                 <div className="divider-h" />
@@ -74,7 +74,7 @@ export default function Contact() {
               <p className="font-body text-sm text-stone leading-relaxed mb-4">
                 Hosting a birthday, anniversary, or corporate gathering? We offer full buyouts and private omakase experiences. Contact us to discuss.
               </p>
-              <a href="tel:+17148523125" className="link-gold">
+              <a href="tel:+17148523325" className="link-gold">
                 Inquire by Phone <span className="line" />
               </a>
             </div>

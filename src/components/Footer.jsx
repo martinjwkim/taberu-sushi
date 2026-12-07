@@ -44,8 +44,8 @@ export default function Footer() {
               <p className="font-body text-sm text-parchment leading-relaxed">
                 131 E Memory Ln<br />Santa Ana, CA 92705
               </p>
-              <a href="tel:+17148523125" className="block font-body text-sm text-parchment hover:text-gold-light transition-colors duration-300 focus-visible:text-gold">
-                (714) 852-3125
+              <a href="tel:+17148523325" className="block font-body text-sm text-parchment hover:text-gold-light transition-colors duration-300 focus-visible:text-gold">
+                (714) 852-3325
               </a>
               <div className="font-body text-sm text-stone">
                 <p>Lunch: 11am – 3pm</p>
